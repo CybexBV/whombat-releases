@@ -2,22 +2,22 @@
  "signatures": [
   {
    "keyid": "6f451a15e0554d893b8959ff3c26b96c59c81f20a64e92dec80b6ed5094d639c",
-   "sig": "069e9860e24b143a52626a33c93aac83efb4f9c2f8204588e29a4d71b5eb0fba35b0ed1e0b12a15172384138956a437b501088aa17650bb0c8d0ab9e3a394901"
+   "sig": "61f79380203f42ce0cbc002365ab4ea6afdbd64002e0371f75eecda37a8d1765bb75c59e25cff592584116c809946eef790dfa32b1edb0c8a6cd6f85abbc490e"
   }
  ],
  "signed": {
   "_type": "timestamp",
-  "expires": "2026-12-16T07:44:57.580485908Z",
+  "expires": "2026-12-16T07:46:15.149677742Z",
   "meta": {
    "snapshot.json": {
     "hashes": {
-     "sha256": "73953331cf464d94c5f35c7e0a59e4f6aa5649f2650d665054dc358060eea9a7"
+     "sha256": "0ffc6956a12c2393e10a56a9e72176c12f59532abaf528e360085a299d223268"
     },
     "length": 593,
-    "version": 11254
+    "version": 11255
    }
   },
   "spec_version": "1.0.31",
-  "version": 11298
+  "version": 11299
  }
 }

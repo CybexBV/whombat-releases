@@ -1,0 +1,70 @@
+{
+ "signatures": [
+  {
+   "keyid": "3c68fdaf61b2a4e5d2faf02f5c3e9c4ca3aa2e8e5896205ed1188dc9423e86bc",
+   "sig": "b69c495cd533cedaf7c4b876b71f37f4ef7a07ce8df8c59fd1c70dc7f8b1b1d4bddba04b6a92e71ab680ffbf75dcdb250f970b9de008b0c5fbfcb923dd607e07"
+  }
+ ],
+ "signed": {
+  "_type": "targets",
+  "expires": "2027-01-08T23:35:12.829003115Z",
+  "spec_version": "1.0.31",
+  "targets": {
+   "clients/channel.json": {
+    "hashes": {
+     "sha256": "ffdc4c84a3383c635fc1f59d503b413b8977cbb607ae1e74c88fdb9f890af067"
+    },
+    "length": 6384
+   },
+   "clients/claude/2.1.348/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "bcb5715b710d59f3ce88e884dcc2255395408d425ebf09d4d5fe67cd108e1e73"
+    },
+    "length": 159957522
+   },
+   "clients/claude/2.1.351/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "9096406b24bf4a1f8a8f73634e726ac9b11b0ef18bed55eda40ef2e587c7cc0a"
+    },
+    "length": 160976669
+   },
+   "clients/claude/2.1.352/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "8e1cd5f6e1a042d3070f1483f60f0dcb4beb5d726abc66ccccd037ca1420954c"
+    },
+    "length": 162487803
+   },
+   "clients/claude/2.1.353/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "4a6f7775e0c4e325605a39118a4449299ba88ff2f3273e2e190f488212d18775"
+    },
+    "length": 164649199
+   },
+   "clients/codex/0.159.2/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "9e2d29a713b94478b240dec2f10e11324cd05fad76dc43e7c639bdf8a1337a6b"
+    },
+    "length": 159961162
+   },
+   "clients/codex/0.159.3/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "3930f31ac5fca861ea3e444e2683f261190d96b63fba58e0a40a879174369cdf"
+    },
+    "length": 159936968
+   },
+   "clients/codex/0.160.0/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "4fcc47ab57f52ff75363951a8761146cd10c8288bd86fed45487dbb204a16b71"
+    },
+    "length": 160727443
+   },
+   "clients/codex/0.160.1/linux-x86_64.tar.gz": {
+    "hashes": {
+     "sha256": "340801565906a7028f6baaa9ab6853addaef221f0016a1417a7c1ffdd96c21f0"
+    },
+    "length": 160785122
+   }
+  },
+  "version": 56
+ }
+}

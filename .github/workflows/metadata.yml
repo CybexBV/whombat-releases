@@ -103,6 +103,18 @@ jobs:
             git pull -q --rebase origin main
           done
           exit 1
+      # GitHub Pages takes a site of at most 1 GB, and every publish adds a whole new role file (Beta's lists every release,
+      # over 1.5 MB). A box asks for the newest versions, and in the middle of a check for the ones just before them, so
+      # the site has the ten newest of each role, and every root: a box that was off for years walks through them all.
+      # The repository itself keeps every version.
+      - name: Only the versions boxes ask for
+        working-directory: releases/metadata
+        run: |
+          for role in development production clients targets snapshot; do
+            ls -1 | grep -E "^[0-9]+\.$role\.json$" | sort -t. -k1,1nr | tail -n +11 | xargs -r rm --
+          done
+          ls -1 | wc -l
+          du -sh .
       # A missing file must answer 404: a box's TUF client asks for the next root (`<n+1>.root.json`) at every refresh
       # and stops only on a 404 or 403. GitHub's own not-found page has answered 503 ("Unicorns") on this site, which
       # fails every refresh; a 404.html of our own in the artifact (never committed, never a TUF file) avoids it.

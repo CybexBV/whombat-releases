@@ -1,5 +1,9 @@
 # whombat-releases
 
+> **This repository must stay public, under this name, for good.** Whombat boxes read their updates from it without a
+> login, and a box on an older release knows no other address for the files: made private, renamed without a redirect,
+> archived or deleted, it leaves those boxes without updates for ever.
+
 The update files of [Whombat](https://whombat.com) boxes. Every box takes the newest release of its channel
 (Production or Development) from here:
 

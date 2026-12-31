@@ -1,0 +1,569 @@
+{
+ "signatures": [
+  {
+   "keyid": "8fdcff0412cafd862b19a7a92d8809f86443659790a72615c589a7ab11e7d1ca",
+   "sig": "9a27b36494085fc4552c80fe4a0867b6b7f5795eddd7bc9cbb736f082715ef46e834ff552a0461fd0177c990230b039f5e0912e5085720090f34ee5d6fb0e707"
+  }
+ ],
+ "signed": {
+  "_type": "targets",
+  "expires": "2027-04-30T06:29:54.683977382Z",
+  "spec_version": "1.0.31",
+  "targets": {
+   "production/host/whombat-20261125.2/whombat-host.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "host-generation",
+      "version": "whombat-20261125.2",
+      "storePath": "/nix/store/bgsivqfagjgw2d8vvhcg6jxbwsiz56g3-nixos-system-whombat-26.05.20260924.c508844",
+      "narHash": "sha256:eabb80a3a69fc56d247e756464998392b7365ee302aeda090da299990f87f768",
+      "closureSize": 7747362600,
+      "managerStorePath": "/nix/store/ivxiivn7biy8vf50j5v9vm77vfqdj4zk-whombat-manager-0.3.0-20261125062839.05ad68d",
+      "paths": 1498,
+      "downloadSize": 3564095894
+     }
+    },
+    "hashes": {
+     "sha256": "0ec5d9a7b2bc7b76ace621c35531ba88db24eaa68eec0f389e1ea3acc4599da8"
+    },
+    "length": 978954
+   },
+   "production/host/whombat-20261224.1/whombat-host.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "host-generation",
+      "version": "whombat-20261224.1",
+      "storePath": "/nix/store/skv8v38zplmsrlbiz82aqjnmni6h7rl3-nixos-system-whombat-26.11.20261220.1fbe61b",
+      "narHash": "sha256:1070daed7b842d982c2b9eaf7f9ac8b1839e2cce6090ab4dcdfefd2d251b1b4d",
+      "closureSize": 7508119000,
+      "managerStorePath": "/nix/store/8f9yhamk6kjy42v8jn4gs47zv4600sws-whombat-manager-0.3.0-20261224062511.4a0ee66",
+      "paths": 1367,
+      "downloadSize": 3507809822
+     }
+    },
+    "hashes": {
+     "sha256": "25c88fee08c7d2170bef429dba8d2980b0d9641df96c3421549ad653311dfcd4"
+    },
+    "length": 913202
+   },
+   "production/host/whombat-20261224.13/whombat-host.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "host-generation",
+      "version": "whombat-20261224.13",
+      "storePath": "/nix/store/5fhwiq0bkways9jp85z2p6hq3vfjjzbs-nixos-system-whombat-26.11.20261220.1fbe61b",
+      "narHash": "sha256:1324de0410c3a14d74b60f80e62e6ddfcfc4f4372cfeac06fc35a592067f0aa2",
+      "closureSize": 7508380424,
+      "managerStorePath": "/nix/store/vnlq61v1ldszd5papynl1wzxwa5xqn5l-whombat-manager-0.3.0-20261224194604.3cd3eb2",
+      "paths": 1367,
+      "downloadSize": 3507923795
+     }
+    },
+    "hashes": {
+     "sha256": "6159e2b1081cece1a727ea605f6c955ced6e1bd2c912445a51b3ece80cd32d80"
+    },
+    "length": 913202
+   },
+   "production/host/whombat-20261224.8/whombat-host.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "host-generation",
+      "version": "whombat-20261224.8",
+      "storePath": "/nix/store/im2v0w2c21wlyamnn1n9bpp99jjys6lh-nixos-system-whombat-26.11.20261220.1fbe61b",
+      "narHash": "sha256:77cbdac5d2bd23bb4f9f980e67071e0d66de77d0b48d6c49e409eb3f92e5deb5",
+      "closureSize": 7508323904,
+      "managerStorePath": "/nix/store/4jxxd4hxc9xa07q2p86j8mxcl1s5la0v-whombat-manager-0.3.0-20261224095448.bb98733",
+      "paths": 1367,
+      "downloadSize": 3507957086
+     }
+    },
+    "hashes": {
+     "sha256": "87571d84b2a3431657a25c98041cd5a9ca5c396c3c8146a40ce0feaeb3fdbac2"
+    },
+    "length": 913202
+   },
+   "production/host/whombat-20261225.8/whombat-host.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "host-generation",
+      "version": "whombat-20261225.8",
+      "storePath": "/nix/store/5pphy1sa66jn8p98mcz6vqkr1fh3sspi-nixos-system-whombat-26.11.20261220.1fbe61b",
+      "narHash": "sha256:05146a49b8c73f2b92cc28b020af0f78621a54fc319f36ae7be519d3ae0d7d54",
+      "closureSize": 7508603768,
+      "managerStorePath": "/nix/store/wmhgbwwijk60g3swk0xf2jrcwvy55sp7-whombat-manager-0.3.0-20261225201255.333b1d6",
+      "paths": 1367,
+      "downloadSize": 3508076911
+     }
+    },
+    "hashes": {
+     "sha256": "30c3fbd80d6801a65a145952f33b6e4a8ed2b085eb2b3a0f92071e1b118e079f"
+    },
+    "length": 913920
+   },
+   "production/host/whombat-20261230.2/whombat-host.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "host-generation",
+      "version": "whombat-20261230.2",
+      "storePath": "/nix/store/hhkc1mzd37l3llsf4g7zi4wmx0hf4zj2-nixos-system-whombat-26.11.20261220.1fbe61b",
+      "narHash": "sha256:ec85d092b5895438857acd9e7c486dbae771dc2178b41ecfffca3afa72ed4c3c",
+      "closureSize": 7509273784,
+      "managerStorePath": "/nix/store/58z67x7p017iha6r1s5h8gz93a3ysvwc-whombat-manager-0.3.0-20261230071122.f65c4ac",
+      "paths": 1367,
+      "downloadSize": 3508413639
+     }
+    },
+    "hashes": {
+     "sha256": "6f1bc9bac3855a10bcb2bb9fa1cbae3e1404219e43ef77ab04c9f909d71ca1d1"
+    },
+    "length": 913652
+   },
+   "production/releases/whombat-20261125.2.json": {
+    "custom": {
+     "whombat": {
+      "kind": "release-tuple",
+      "tuple": {
+       "releaseId": "whombat-20261125.2",
+       "runtime": {
+        "version": "0.2.0-20261125062839.05ad68d",
+        "storePath": "/nix/store/3rmdc00s10850mxkvlv65xvdkkhq8gv8-whombat-runtime-0.2.0-20261125062839.05ad68d",
+        "narHash": "sha256:77e72225f8d652bc72cb787726093373f9978ca554df8c978821e59d5dc295e5",
+        "schemaReads": {
+         "min": 77,
+         "max": 111
+        },
+        "schemaWrites": 111,
+        "protocol": {
+         "min": 5000,
+         "max": 5009
+        },
+        "hostAbi": {
+         "min": 1,
+         "max": 1
+        }
+       },
+       "providers": [],
+       "host": {
+        "version": "whombat-20261125.2",
+        "storePath": "/nix/store/bgsivqfagjgw2d8vvhcg6jxbwsiz56g3-nixos-system-whombat-26.05.20260924.c508844",
+        "narHash": "sha256:eabb80a3a69fc56d247e756464998392b7365ee302aeda090da299990f87f768",
+        "abi": 1
+       },
+       "manager": {
+        "version": "0.3.0-20261125062839.05ad68d",
+        "storePath": "/nix/store/ivxiivn7biy8vf50j5v9vm77vfqdj4zk-whombat-manager-0.3.0-20261125062839.05ad68d",
+        "narHash": "sha256:23b8f2121aa64f4468794597d779d2eac9c18595cffa1b38f01a7ee2f104ffe0"
+       }
+      }
+     }
+    },
+    "hashes": {
+     "sha256": "3dc9fba76d8f0c3aaebadb09c06ed67d6524f51a6a330ae3fe65153b5c7b65f0"
+    },
+    "length": 880
+   },
+   "production/releases/whombat-20261125.7.json": {
+    "custom": {
+     "whombat": {
+      "kind": "release-tuple",
+      "tuple": {
+       "releaseId": "whombat-20261125.7",
+       "runtime": {
+        "version": "0.2.0-20261125102047.bdec765",
+        "storePath": "/nix/store/xbr02ka882s6h4zf69cp72ck2cydkrr8-whombat-runtime-0.2.0-20261125102047.bdec765",
+        "narHash": "sha256:99b875a0ce5d3e3e89a2519d6c7c6dca7a41a35bd0804c20bd84ac3f0d7b8719",
+        "schemaReads": {
+         "min": 77,
+         "max": 111
+        },
+        "schemaWrites": 111,
+        "protocol": {
+         "min": 5000,
+         "max": 5009
+        },
+        "hostAbi": {
+         "min": 1,
+         "max": 1
+        }
+       },
+       "providers": [],
+       "host": {
+        "version": "whombat-20261125.2",
+        "storePath": "/nix/store/bgsivqfagjgw2d8vvhcg6jxbwsiz56g3-nixos-system-whombat-26.05.20260924.c508844",
+        "narHash": "sha256:eabb80a3a69fc56d247e756464998392b7365ee302aeda090da299990f87f768",
+        "abi": 1
+       },
+       "manager": {
+        "version": "0.3.0-20261125062839.05ad68d",
+        "storePath": "/nix/store/ivxiivn7biy8vf50j5v9vm77vfqdj4zk-whombat-manager-0.3.0-20261125062839.05ad68d",
+        "narHash": "sha256:23b8f2121aa64f4468794597d779d2eac9c18595cffa1b38f01a7ee2f104ffe0"
+       }
+      }
+     }
+    },
+    "hashes": {
+     "sha256": "d81a0cee96b59bec53d1ac7b6ebb640b4ccc6e2801bbc8af4b537593546866b4"
+    },
+    "length": 880
+   },
+   "production/releases/whombat-20261224.1.json": {
+    "custom": {
+     "sourceRevision": "4a0ee66e0d71f6265568fef51a63479617399903",
+     "whombat": {
+      "kind": "release-tuple",
+      "tuple": {
+       "releaseId": "whombat-20261224.1",
+       "runtime": {
+        "version": "0.2.0-20261224062511.4a0ee66",
+        "storePath": "/nix/store/na0n1aqaidgiflibd6scd98barhkplyg-whombat-runtime-0.2.0-20261224062511.4a0ee66",
+        "narHash": "sha256:03069670d9b6d06d85cc0604dbd0f56873ea01e002b3299706ceb126b497960a",
+        "schemaReads": {
+         "min": 77,
+         "max": 228
+        },
+        "schemaWrites": 228,
+        "protocol": {
+         "min": 5000,
+         "max": 5147
+        },
+        "hostAbi": {
+         "min": 1,
+         "max": 1
+        }
+       },
+       "providers": [],
+       "host": {
+        "version": "whombat-20261224.1",
+        "storePath": "/nix/store/skv8v38zplmsrlbiz82aqjnmni6h7rl3-nixos-system-whombat-26.11.20261220.1fbe61b",
+        "narHash": "sha256:1070daed7b842d982c2b9eaf7f9ac8b1839e2cce6090ab4dcdfefd2d251b1b4d",
+        "abi": 1
+       },
+       "manager": {
+        "version": "0.3.0-20261224062511.4a0ee66",
+        "storePath": "/nix/store/8f9yhamk6kjy42v8jn4gs47zv4600sws-whombat-manager-0.3.0-20261224062511.4a0ee66",
+        "narHash": "sha256:1b557270c97234dd71b457a67144ae7371be15f0041f3080894f4cbe8e015b23"
+       }
+      }
+     }
+    },
+    "hashes": {
+     "sha256": "84c0bfdc930e8162da18fbb0592e2826765df0305f964dd476a09a039f134649"
+    },
+    "length": 880
+   },
+   "production/releases/whombat-20261224.9.json": {
+    "custom": {
+     "sourceRevision": "d7057217b3f1f6fd128de657ab263d98362b8728",
+     "whombat": {
+      "kind": "release-tuple",
+      "tuple": {
+       "releaseId": "whombat-20261224.9",
+       "runtime": {
+        "version": "0.2.0-20261224115133.d705721",
+        "storePath": "/nix/store/ji717fa00lvlvx1ybxrfli7clcj5g6h0-whombat-runtime-0.2.0-20261224115133.d705721",
+        "narHash": "sha256:86978e4a3ced21896882ffd4aead72c25b4d3428515b4104cfe03b73550e0a42",
+        "schemaReads": {
+         "min": 77,
+         "max": 228
+        },
+        "schemaWrites": 228,
+        "protocol": {
+         "min": 5000,
+         "max": 5148
+        },
+        "hostAbi": {
+         "min": 1,
+         "max": 1
+        }
+       },
+       "providers": [],
+       "host": {
+        "version": "whombat-20261224.8",
+        "storePath": "/nix/store/im2v0w2c21wlyamnn1n9bpp99jjys6lh-nixos-system-whombat-26.11.20261220.1fbe61b",
+        "narHash": "sha256:77cbdac5d2bd23bb4f9f980e67071e0d66de77d0b48d6c49e409eb3f92e5deb5",
+        "abi": 1
+       },
+       "manager": {
+        "version": "0.3.0-20261224095448.bb98733",
+        "storePath": "/nix/store/4jxxd4hxc9xa07q2p86j8mxcl1s5la0v-whombat-manager-0.3.0-20261224095448.bb98733",
+        "narHash": "sha256:1b557270c97234dd71b457a67144ae7371be15f0041f3080894f4cbe8e015b23"
+       }
+      }
+     }
+    },
+    "hashes": {
+     "sha256": "c11f2e23281bd65c1faf1ab476ee4507fd8bdcaf2f7e6f2404d0b1c2fc9c0f90"
+    },
+    "length": 880
+   },
+   "production/releases/whombat-20261225.2.json": {
+    "custom": {
+     "sourceRevision": "d518c3904738c79b0d35104e2f03c328e1b21f84",
+     "whombat": {
+      "kind": "release-tuple",
+      "tuple": {
+       "releaseId": "whombat-20261225.2",
+       "runtime": {
+        "version": "0.2.0-20261225050203.d518c39",
+        "storePath": "/nix/store/lrsawnp8fpp8p87b4as2n00vv5yjigg1-whombat-runtime-0.2.0-20261225050203.d518c39",
+        "narHash": "sha256:a93da8daa2458b4c125cdd3445c8d99cc87cd04606b0affea9851e433991329f",
+        "schemaReads": {
+         "min": 77,
+         "max": 228
+        },
+        "schemaWrites": 228,
+        "protocol": {
+         "min": 5000,
+         "max": 5149
+        },
+        "hostAbi": {
+         "min": 1,
+         "max": 1
+        }
+       },
+       "providers": [],
+       "host": {
+        "version": "whombat-20261224.13",
+        "storePath": "/nix/store/5fhwiq0bkways9jp85z2p6hq3vfjjzbs-nixos-system-whombat-26.11.20261220.1fbe61b",
+        "narHash": "sha256:1324de0410c3a14d74b60f80e62e6ddfcfc4f4372cfeac06fc35a592067f0aa2",
+        "abi": 1
+       },
+       "manager": {
+        "version": "0.3.0-20261224194604.3cd3eb2",
+        "storePath": "/nix/store/vnlq61v1ldszd5papynl1wzxwa5xqn5l-whombat-manager-0.3.0-20261224194604.3cd3eb2",
+        "narHash": "sha256:1b557270c97234dd71b457a67144ae7371be15f0041f3080894f4cbe8e015b23"
+       }
+      }
+     }
+    },
+    "hashes": {
+     "sha256": "55b44b3364cc71df6fc0a41c2d70fb0856e29a9cccc1e86d11b1bc508c0cb073"
+    },
+    "length": 881
+   },
+   "production/releases/whombat-20261226.5.json": {
+    "custom": {
+     "sourceRevision": "d31389c07aadc199f07b8a68856c6ea887bfbbd6",
+     "whombat": {
+      "kind": "release-tuple",
+      "tuple": {
+       "releaseId": "whombat-20261226.5",
+       "runtime": {
+        "version": "0.2.0-20261226081142.d31389c",
+        "storePath": "/nix/store/ca5dkrkr5apzgq6ia614aza3v5y6gra7-whombat-runtime-0.2.0-20261226081142.d31389c",
+        "narHash": "sha256:38e72f4d52a5aa9ae9b7b1dd2108a5927dc5c7668366fa3210f75134865a0ee9",
+        "schemaReads": {
+         "min": 77,
+         "max": 229
+        },
+        "schemaWrites": 229,
+        "protocol": {
+         "min": 5000,
+         "max": 5150
+        },
+        "hostAbi": {
+         "min": 1,
+         "max": 1
+        }
+       },
+       "providers": [],
+       "host": {
+        "version": "whombat-20261225.8",
+        "storePath": "/nix/store/5pphy1sa66jn8p98mcz6vqkr1fh3sspi-nixos-system-whombat-26.11.20261220.1fbe61b",
+        "narHash": "sha256:05146a49b8c73f2b92cc28b020af0f78621a54fc319f36ae7be519d3ae0d7d54",
+        "abi": 1
+       },
+       "manager": {
+        "version": "0.3.0-20261225201255.333b1d6",
+        "storePath": "/nix/store/wmhgbwwijk60g3swk0xf2jrcwvy55sp7-whombat-manager-0.3.0-20261225201255.333b1d6",
+        "narHash": "sha256:90a0df8fd5b0932d626b210461580bdf963863651b825ab3d7b5a8d1f86ea769"
+       }
+      }
+     }
+    },
+    "hashes": {
+     "sha256": "478a04b755627b93d10108fc06fe80d20f51b0a4d78cd1d3e402f9ee3947a4e0"
+    },
+    "length": 880
+   },
+   "production/releases/whombat-20261230.3.json": {
+    "custom": {
+     "sourceRevision": "77171bc761b33832557be378c9ce6b51b65235af",
+     "whombat": {
+      "kind": "release-tuple",
+      "tuple": {
+       "releaseId": "whombat-20261230.3",
+       "runtime": {
+        "version": "0.2.0-20261230083030.77171bc",
+        "storePath": "/nix/store/zrwm8wr92np93ngk2xiivq7pxggpr2nn-whombat-runtime-0.2.0-20261230083030.77171bc",
+        "narHash": "sha256:2a97bafb03f94fe66b28d2c58ea3b46cf9217609ebe0b75d18105bbf7b060f62",
+        "schemaReads": {
+         "min": 77,
+         "max": 231
+        },
+        "schemaWrites": 231,
+        "protocol": {
+         "min": 5000,
+         "max": 5151
+        },
+        "hostAbi": {
+         "min": 1,
+         "max": 1
+        }
+       },
+       "providers": [],
+       "host": {
+        "version": "whombat-20261230.2",
+        "storePath": "/nix/store/hhkc1mzd37l3llsf4g7zi4wmx0hf4zj2-nixos-system-whombat-26.11.20261220.1fbe61b",
+        "narHash": "sha256:ec85d092b5895438857acd9e7c486dbae771dc2178b41ecfffca3afa72ed4c3c",
+        "abi": 1
+       },
+       "manager": {
+        "version": "0.3.0-20261230071122.f65c4ac",
+        "storePath": "/nix/store/58z67x7p017iha6r1s5h8gz93a3ysvwc-whombat-manager-0.3.0-20261230071122.f65c4ac",
+        "narHash": "sha256:a00758691c12b31c4a7671abb4ae9bd5566a4911882c58a0467a640e8b6ec78d"
+       }
+      }
+     }
+    },
+    "hashes": {
+     "sha256": "4b471c743ada7f17c212444c25cb061f91504896c631760b7a78c5875e8c21c7"
+    },
+    "length": 880
+   },
+   "production/runtime/0.2.0-20261125062839.05ad68d/whombat-runtime.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "runtime-bundle",
+      "version": "0.2.0-20261125062839.05ad68d",
+      "storePath": "/nix/store/3rmdc00s10850mxkvlv65xvdkkhq8gv8-whombat-runtime-0.2.0-20261125062839.05ad68d",
+      "narHash": "sha256:77e72225f8d652bc72cb787726093373f9978ca554df8c978821e59d5dc295e5",
+      "closureSize": 935715368,
+      "paths": 163,
+      "downloadSize": 264692237
+     }
+    },
+    "hashes": {
+     "sha256": "345196a22958de7b1962a0ca5684c9ea0225b3aa0e76faebd8c19431b3408b2e"
+    },
+    "length": 89706
+   },
+   "production/runtime/0.2.0-20261125102047.bdec765/whombat-runtime.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "runtime-bundle",
+      "version": "0.2.0-20261125102047.bdec765",
+      "storePath": "/nix/store/xbr02ka882s6h4zf69cp72ck2cydkrr8-whombat-runtime-0.2.0-20261125102047.bdec765",
+      "narHash": "sha256:99b875a0ce5d3e3e89a2519d6c7c6dca7a41a35bd0804c20bd84ac3f0d7b8719",
+      "closureSize": 935719672,
+      "paths": 163,
+      "downloadSize": 264696841
+     }
+    },
+    "hashes": {
+     "sha256": "0f0dd33d6ef221f6f195bb83eebd5b73a87509788278ef6cd6deac722bab0db6"
+    },
+    "length": 89706
+   },
+   "production/runtime/0.2.0-20261224062511.4a0ee66/whombat-runtime.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "runtime-bundle",
+      "version": "0.2.0-20261224062511.4a0ee66",
+      "storePath": "/nix/store/na0n1aqaidgiflibd6scd98barhkplyg-whombat-runtime-0.2.0-20261224062511.4a0ee66",
+      "narHash": "sha256:03069670d9b6d06d85cc0604dbd0f56873ea01e002b3299706ceb126b497960a",
+      "closureSize": 381395440,
+      "paths": 48,
+      "downloadSize": 115880517
+     }
+    },
+    "hashes": {
+     "sha256": "c9d67a9e624bd5e7762cd9c98aecd8089c2559d59bf70d1a0447cae338891d27"
+    },
+    "length": 26911
+   },
+   "production/runtime/0.2.0-20261224115133.d705721/whombat-runtime.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "runtime-bundle",
+      "version": "0.2.0-20261224115133.d705721",
+      "storePath": "/nix/store/ji717fa00lvlvx1ybxrfli7clcj5g6h0-whombat-runtime-0.2.0-20261224115133.d705721",
+      "narHash": "sha256:86978e4a3ced21896882ffd4aead72c25b4d3428515b4104cfe03b73550e0a42",
+      "closureSize": 381489672,
+      "paths": 48,
+      "downloadSize": 115811505
+     }
+    },
+    "hashes": {
+     "sha256": "12bf2d30ca360fc55093c0016d32efdcd0fa2f6ac5ab516c9238f19be21b6490"
+    },
+    "length": 26911
+   },
+   "production/runtime/0.2.0-20261225050203.d518c39/whombat-runtime.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "runtime-bundle",
+      "version": "0.2.0-20261225050203.d518c39",
+      "storePath": "/nix/store/lrsawnp8fpp8p87b4as2n00vv5yjigg1-whombat-runtime-0.2.0-20261225050203.d518c39",
+      "narHash": "sha256:a93da8daa2458b4c125cdd3445c8d99cc87cd04606b0affea9851e433991329f",
+      "closureSize": 381507168,
+      "paths": 48,
+      "downloadSize": 115836013
+     }
+    },
+    "hashes": {
+     "sha256": "0781e9dfff8d0d2c1918a5df9f89b85d550988c19d8e59de7646df710a2d9106"
+    },
+    "length": 26911
+   },
+   "production/runtime/0.2.0-20261226081142.d31389c/whombat-runtime.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "runtime-bundle",
+      "version": "0.2.0-20261226081142.d31389c",
+      "storePath": "/nix/store/ca5dkrkr5apzgq6ia614aza3v5y6gra7-whombat-runtime-0.2.0-20261226081142.d31389c",
+      "narHash": "sha256:38e72f4d52a5aa9ae9b7b1dd2108a5927dc5c7668366fa3210f75134865a0ee9",
+      "closureSize": 381735608,
+      "paths": 48,
+      "downloadSize": 115938192
+     }
+    },
+    "hashes": {
+     "sha256": "c61c40722fd89f55c5edeb0bd314d55354cfcd28c4cc0b64f4135834457e5cbc"
+    },
+    "length": 26911
+   },
+   "production/runtime/0.2.0-20261230083030.77171bc/whombat-runtime.index.json": {
+    "custom": {
+     "whombat": {
+      "kind": "closure-index",
+      "of": "runtime-bundle",
+      "version": "0.2.0-20261230083030.77171bc",
+      "storePath": "/nix/store/zrwm8wr92np93ngk2xiivq7pxggpr2nn-whombat-runtime-0.2.0-20261230083030.77171bc",
+      "narHash": "sha256:2a97bafb03f94fe66b28d2c58ea3b46cf9217609ebe0b75d18105bbf7b060f62",
+      "closureSize": 382301944,
+      "paths": 48,
+      "downloadSize": 116328202
+     }
+    },
+    "hashes": {
+     "sha256": "78608b64a40713ff30780607374653454f53352429170979a26e555e90b20b67"
+    },
+    "length": 26911
+   }
+  },
+  "version": 45
+ }
+}
